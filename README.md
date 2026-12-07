@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-shared-gold)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-shared-gold)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-shared-gold)
 <!-- links:end -->
 
 One wallet for AzerothCore + mod-playerbots: the character you play holds all the gold, your bots never keep any.
@@ -61,3 +62,5 @@ bot was never credited that restore is a no-op.
   of their own.
 - Depends on mod-playerbots (`Playerbots.h`, `PlayerbotAI::GetMaster`) and on the core hooks `OnPlayerMoneyChanged`,
   `OnPlayerCanSellItem`, `OnPlayerQuestComputeXP`, `OnPlayerCompleteQuest`, `OnPlayerBeforeLootMoney`.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-shared-gold).
